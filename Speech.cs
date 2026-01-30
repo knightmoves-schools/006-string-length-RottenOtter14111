@@ -5,6 +5,8 @@ public class Speech
 
     public string PrintLengthAndTwentySecondLetter(){
         //Add your code here
-        return "Qoute";
+        var length = Quote.Length;
+        var twentySecond = Quote[21];
+        return $"{length} {twentySecond}";
     }
 }
